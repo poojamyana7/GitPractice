@@ -1,0 +1,36 @@
+Create a repository, track changes, work with branches, collaborate using GitHub, resolve simple conflicts, and explain what each command does.
+---> GIT BASICS <---
+Git → Version Control System (tracks changes in your code)
+
+GitHub → Website where Git repositories are stored online.
+
+What is a Repository?
+run: git init
+It created a hidden folder called: '.git', This .git folder is the brain of Git.
+- It stores:
+Every commit you'll make.
+The history of your project.
+Branch information.
+Configuration.
+Without the .git folder, Git has no memory.
+
+-> What does git init do?
+-git init initializes an empty Git repository in the current folder by creating a hidden .git directory. From that point onward, Git can start tracking changes made in that project.
+
+run: git status
+Instead of opening every file and checking what changed, it tells you what all changes you made.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
